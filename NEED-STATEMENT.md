@@ -2,10 +2,7 @@
  ### PUBLIC SAFETY SYSTEM TO CONTROL TRAFFIC FLOW 
 
 ### 1.1 QUESTION ANSWERS
-                           Table 1: Questions and answers
-<html>
-<body>
-<!--StartFragment-->
+
 
 Sl.No | Questions | Answer | Objective/Function/Constraint
 -- | -- | -- | --
