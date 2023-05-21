@@ -25,4 +25,21 @@
 |Total| |20|0|19|17|
 
 ### 3.3 JUSTIFICATION FOR THE SCORES GIVEN
+|DESGIN NO|OBJECTIVE|SCORE ALLOCATED|JUSTIFICATION FOR SCORE|
+|---|---|---|---|
+|1|Aesthectic|-8|Normal looking|
+| |Cost|7|Affordable Cost|
+| |Installation|12|Easy to install in any place|
+| |User Friendly|9|It should be user friendly and no harm from the robot|
+| |Maintenance|0|Maintenance should be very low and easy to maintain|
+|2|Aesthectic|0|Detum|
+| |Cost|0|Detum|
+| |Installation|0|Detum|
+| |User Friendly|0|Detum|
+| |Maintenance|0|Detum|
+|3|Aesthectic|16|The robot should be attractive|
+| |Cost|-7|Budget should be less|
+| |Installation|6|Easy to install in any place|
+| |User Friendly|9|Analyze and control the traffic flow|
+| |Maintenance|-5|Maintenance should be twice in the year|
 
