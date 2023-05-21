@@ -42,4 +42,9 @@
 | |Installation|6|Easy to install in any place|
 | |User Friendly|9|Analyze and control the traffic flow|
 | |Maintenance|-5|Maintenance should be twice in the year|
+|4|Aesthectic|8|It should be normal but good looking robot|
+| |Cost|7|Affordable cost|
+| |Installation|6|In some places installation is not necessary|
+| |User Friendly|-9|Able to manage a traffic with a good flow|
+| |Maintenance|5|It should have maintenance about 70% yearly|
 
