@@ -1,4 +1,4 @@
-###  NEED STATEMENT 
+##  NEED STATEMENT :
  ### PUBLIC SAFETY SYSTEM TO CONTROL TRAFFIC FLOW 
 
 ### 1.1 QUESTION ANSWERS
@@ -12,11 +12,20 @@
 5 | Whether the Robotic   Traffic Controller should be able to control all 4 roads together at a time? | Yes | Yes |   |  
 6 | What will be the   space provided or available for robot incase it has to be made movable? | Upto 30cm diameter. |   |   | Yes
 7 | Any other information   that system should aware the people about? | Yes, it would be   better if it aware the people about current climate temperature or Safety   measures. |   | Yes |  
-8 | Whether the system   should be user friendly? | Yes it should be user   friendly and aesthetic in appearance. | Yes |   |  
-9 | What should be the   maximum cost that you can invest on a robot traffic control system? | Maximum upto 3500/- |   |   | Yes
+
+### 1.2 Identifying client's objectives
+  | List of   Objectives:|
+|-- | --|
+1 | Semi-Automatic| |
+2 | Able to control 4   roads together at a time.|
+3 | User friendly and   aesthetic in appearance|
 
 
 
-</body>
 
-</html>
+
+### Problem definition version 1.1 :-
+To design a semi-automatic, user-friendly and aesthetic robot to control traffic for 4 directed road intersection at a time.
+
+
+
