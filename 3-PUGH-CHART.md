@@ -1,5 +1,5 @@
-###  PUGH CHART
-Assigning weights to objectives
+
+### 3.1Assigning weights to objectives
 
 
 |OBJECTIVES|WEIGHTS|
@@ -12,7 +12,7 @@ Assigning weights to objectives
 |User Friendly  | 9 |
 | Maintenance  | 5 |
 
-Pugh Chart for four the 4 alternative design shown in figures
+### 3.2 Pugh Chart for four the 4 alternative design shown in figures
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |---|---|---|---|---|---|
 |Aesthectic|8|-|0|++|+|
@@ -24,5 +24,5 @@ Pugh Chart for four the 4 alternative design shown in figures
 |Score(-)| |-8|0|-12|-9|
 |Total| |20|0|19|17|
 
-### adasvVFADFfa
+### 3.3 JUSTIFICATION FOR THE SCORES GIVEN
 
