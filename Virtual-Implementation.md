@@ -1,5 +1,6 @@
 ## 3D Virtual Diagram
-![Virtual diagram](https://github.com/D-Div-2023/D_11/assets/131357946/3d53f9b9-6ad2-400b-863e-f9ea6ce7fa10)
+![D@!](https://github.com/D-Div-2023/D_11/assets/131357946/deef4f81-cc74-4ee8-bd4c-cdf1b30f8391)
+
 
 
 
