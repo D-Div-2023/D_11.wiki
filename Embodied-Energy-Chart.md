@@ -9,5 +9,5 @@
 |7. | Acrylic sheet | Length: 2cm, Width: 2cm, Thickness: 3mm | 3 | 0.19824 | 1.593 | 0.3157|
 |8. | Foam Sheet | Length: 20cm, Width:20cm, Thickness: 8mm | 2 | 0.045312 | 1.593 | 0.07218|
 |9. | Nut M12 | - | 4 | 0.08 | 0.02 | 0.0016|
-|10. | Plastic Gears | 8cm and 3cm | 2 | 0.14 | 0.07 | 0.0098|
-|Total |   |   |   | 2.106966kg |   | 7.04136|
+|10. | Plastic Gears | 8cm and 3cm | 6 | 0.84 | 0.07 | 0.0588|
+|Total |   |   |   | 2.106966kg |   | 7.08056|
