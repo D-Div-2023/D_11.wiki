@@ -7,9 +7,8 @@
 |3. | Bread board | - | 1 | 0.02 | 60 | 1.2|
 |6. | Relay | - | 1 | 0.01 | 0.01 | 0.0001|
 |7. | Adapter | 12V | 1 | 0.04 | 0.08 | 0.0016|
-|8. | Acrylic sheet | 30cm,3cm,0.4cm | 2 | 0.8496 | 1.593 | 1.3534|
-|9. | Acrylic sheet | 30cm,7cm,0.4cm | 2 | 0.19824 | 1.593 | 0.3157|
+|8. | Acrylic sheet | Length:5cm,Width:5cm,Thickness:3mm| 3 |  |  | |
+|9. | Acrylic sheet | Length:2cm,Width:7cm,Thickness:3mm | 2 | 0.19824 | 1.593 | 0.3157|
 |10. | Acrylic sheet | 8cm,1.5cm,0.4cm | 8 | 0.045312 | 1.593 | 0.07218|
-|11. | Acrylic sheet | 30cm,7cm,0.4cm | 2 | 0.19824 | 1.593 | 0.31579|
 |Total |   |   |   | 2.036966kg |   | 3.23972|
 
