@@ -2,8 +2,8 @@
 <body>
 <!--StartFragment-->
 
-SI No. | Consumables | Specification | Quantity | Weight(kg) | Unit emboided(MJ/kg) | Total emboided Energy(MJ)
--- | -- | -- | -- | -- | -- | --
+|SI No. | Consumables | Specification | Quantity | Weight(kg) | Unit emboided(MJ/kg) | Total emboided Energy(MJ)|
+|-- | -- | -- | -- | -- | -- | ---|
 |1. | Acrylic Sheet | length-40cm,width-40cm,thickness-0.4cm | 2 | 1.510 | 1.593 | 0.845|
 |2. | Clamps | - | 5 | 0.008 | 0.04 | 0.32|
 |3. | DC Motor | 60rpm | 2 | 0.08 | 0.08 | 0.0128|
