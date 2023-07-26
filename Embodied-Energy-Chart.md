@@ -2,11 +2,9 @@
 
 |SI No. | Consumables | Specification | Quantity | Weight(kg) | Unit emboided(MJ/kg) | Total emboided Energy(MJ)|
 |-- | -- | -- | -- | -- | -- | ---|
-
 |1. | DC Motor | 300rpm | 1 | 0.04 | 0.08 | 0.0128|
 |2. | Arduino Uno | - | 1 | 0.05 | 0.05 | 0.0025|
 |3. | Bread board | - | 1 | 0.02 | 0.02 | 0.0004|
-|4. | Sponge | length-40cm | 1 | 0.005 | 0.005 | 0.00025|
 |5. | wires | - | 30 | 0.001 | 0.01 | 0.00001|
 |6. | Relay | - | 1 | 0.01 | 0.01 | 0.0001|
 |7. | Adapter | 12V | 1 | 0.04 | 0.04 | 0.0016|
