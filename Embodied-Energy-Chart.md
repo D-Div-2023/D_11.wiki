@@ -1,12 +1,9 @@
-<html>
-<body>
-<!--StartFragment-->
+
 
 |SI No. | Consumables | Specification | Quantity | Weight(kg) | Unit emboided(MJ/kg) | Total emboided Energy(MJ)|
 |-- | -- | -- | -- | -- | -- | ---|
-|1. | Acrylic Sheet | length-40cm,width-40cm,thickness-0.4cm | 2 | 1.510 | 1.593 | 0.845|
-|2. | Clamps | - | 5 | 0.008 | 0.04 | 0.32|
-|3. | DC Motor | 60rpm | 2 | 0.08 | 0.08 | 0.0128|
+|1. | Acrylic Sheet | length-5cm,width-5cm,thickness-3mm | 3 |  |  | |
+|3. | DC Motor | 300rpm | 1 | 0.04 | 0.08 | 0.0128|
 |4. | Arduino Uno | - | 1 | 0.05 | 0.05 | 0.0025|
 |5. | Bread board | - | 1 | 0.02 | 0.02 | 0.0004|
 |6. | Sponge | length-40cm | 1 | 0.005 | 0.005 | 0.00025|
@@ -19,6 +16,3 @@
 |14. | Acrylic sheet | 30cm,7cm,0.4cm | 2 | 0.19824 | 1.593 | 0.31579|
 |Total |   |   |   | 2.036966kg |   | 3.23972|
 
-<!--EndFragment-->
-</body>
-</html>
